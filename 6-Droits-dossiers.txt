@@ -1,0 +1,32 @@
+﻿=== Partages SMB ===
+
+Name        Path                   
+----        ----                   
+Logiciels   C:\Partages\Logiciels  
+Pedagogique C:\Partages\Pedagogique
+Perso       C:\Partages\Perso      
+
+
+
+=== Droits NTFS : Pedagogique ===
+C:\Partages\Pedagogique ESUP\GG-Etudiants:(OI)(CI)(RX)
+                        ESUP\GG-Intervenants:(OI)(CI)(M)
+                        ESUP\Administrateur:(OI)(CI)(F)
+                        AUTORITE NT\Système:(OI)(CI)(F)
+
+1 fichiers correctement traités ; échec du traitement de 0 fichiers
+=== Droits NTFS : Logiciels ===
+C:\Partages\Logiciels AUTORITE NT\Système:(I)(OI)(CI)(F)
+                      BUILTIN\Administrateurs:(I)(OI)(CI)(F)
+                      BUILTIN\Utilisateurs:(I)(OI)(CI)(RX)
+                      BUILTIN\Utilisateurs:(I)(CI)(AD)
+                      BUILTIN\Utilisateurs:(I)(CI)(WD)
+                      CREATEUR PROPRIETAIRE:(I)(OI)(CI)(IO)(F)
+
+1 fichiers correctement traités ; échec du traitement de 0 fichiers
+=== Droits NTFS : dossier perso (exemple) ===
+C:\Partages\Perso\dtoliver ESUP\dtoliver:(OI)(CI)(M)
+                           ESUP\Administrateur:(OI)(CI)(F)
+                           AUTORITE NT\Système:(OI)(CI)(F)
+
+1 fichiers correctement traités ; échec du traitement de 0 fichiers

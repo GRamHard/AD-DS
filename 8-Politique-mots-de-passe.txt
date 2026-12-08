@@ -1,0 +1,17 @@
+﻿
+
+ComplexityEnabled           : True
+DistinguishedName           : DC=esup,DC=local
+LockoutDuration             : 00:30:00
+LockoutObservationWindow    : 00:30:00
+LockoutThreshold            : 5
+MaxPasswordAge              : 42.00:00:00
+MinPasswordAge              : 1.00:00:00
+MinPasswordLength           : 12
+objectClass                 : {domainDNS}
+objectGuid                  : 77036a23-30e4-418f-9e1c-2eb3293abab1
+PasswordHistoryCount        : 24
+ReversibleEncryptionEnabled : False
+
+
+

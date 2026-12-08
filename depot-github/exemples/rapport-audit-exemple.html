@@ -1,0 +1,30 @@
+﻿<html><head><meta charset='utf-8'><title>Audit de sécurité ESUP</title><style>body{font-family:Segoe UI,Arial,sans-serif;margin:30px;color:#222}h1{color:#1f3b63}h2{border-bottom:2px solid #1f3b63;padding-bottom:4px;margin-top:28px}table{border-collapse:collapse;width:100%}th{background:#1f3b63;color:#fff;text-align:left;padding:6px}td{border:1px solid #ccc;padding:6px}.alerte{color:#b00020;font-weight:bold}.ok{color:#2e7d32;font-weight:bold}</style></head><body>
+<h1>Rapport d'audit de sécurité - ESUP</h1>
+<p>Généré le 08/12/2026 11:32 sur DC01. Période analysée : 24 heure(s). Contrôleurs : DC01, DC02.</p>
+<h2>Résumé</h2>
+<p class='alerte'>Niveau d'alerte : ALERTE</p>
+<ul>
+<li>Échecs d'authentification analysés : 14</li>
+<li>Comptes en brute-force probable : 1</li>
+<li>Sources de password spraying : 1</li>
+<li>Événements de verrouillage : 2</li>
+</ul>
+<h2>Brute-force probable : nombreux échecs sur un même compte</h2><table>
+<colgroup><col/><col/><col/><col/><col/><col/></colgroup>
+<tr><th>Compte</th><th>Echecs</th><th>Sources</th><th>PremierEchec</th><th>DernierEchec</th><th>Verrouille</th></tr>
+<tr><td>badbunny</td><td>6</td><td>CLIENT01</td><td>08/12 10:28:13</td><td>08/12 10:28:13</td><td>OUI</td></tr>
+</table>
+
+<h2>Password spraying probable : une même source vise de nombreux comptes</h2><table>
+<colgroup><col/><col/><col/><col/></colgroup>
+<tr><th>Source</th><th>ComptesVises</th><th>Echecs</th><th>Comptes</th></tr>
+<tr><td>CLIENT01</td><td>9</td><td>14</td><td>tscott, klamar, centralcee, karolg, jbalvin, anakamura, burnaboy, dtoliver, badbunny</td></tr>
+</table>
+
+<h2>Comptes verrouillés (événement 4740)</h2><table>
+<colgroup><col/><col/><col/></colgroup>
+<tr><th>Compte</th><th>Evenements</th><th>Controleurs</th></tr>
+<tr><td>badbunny</td><td>2</td><td>DC01, DC02</td></tr>
+</table>
+
+</body></html>

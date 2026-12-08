@@ -1,0 +1,8 @@
+﻿"GPO";"Statut";"Liens";"FiltreWMI";"Modification"
+"GPO-Examen-AppLocker";"AllSettingsEnabled";"esup.local/Salles-Examens";;"08/12/2026 01:39:20"
+"GPO-Salles-Examens";"AllSettingsEnabled";"esup.local/Salles-Examens";"Win11-Postes";"05/12/2026 01:43:28"
+"Default Domain Policy";"AllSettingsEnabled";"esup.local";;"04/12/2026 23:33:30"
+"GPO-Logiciels";"AllSettingsEnabled";"esup.local/Salles-Examens";;"05/12/2026 01:34:56"
+"Default Domain Controllers Policy";"AllSettingsEnabled";"esup.local/Domain Controllers";;"03/12/2026 17:00:28"
+"GPO-Etudiants-Restriction";"AllSettingsEnabled";"esup.local/Etudiants";;"08/12/2026 01:37:24"
+"GPO-Cartographie-ESUP";"AllSettingsEnabled";"esup.local";;"05/12/2026 00:41:10"

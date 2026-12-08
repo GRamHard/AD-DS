@@ -1,0 +1,7 @@
+﻿
+> Autoriser ESUP\GG-Support-Pedagogique     Reset Password
+> Autoriser ESUP\GG-Support-Pedagogique     ACCÈS SPÉCIAL pour pwdLastSet
+                                            WRITE PROPERTY
+                                            READ PROPERTY
+
+

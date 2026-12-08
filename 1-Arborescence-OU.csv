@@ -1,0 +1,8 @@
+﻿"OU";"Chemin";"Utilisateurs";"Groupes";"Ordinateurs"
+"Administration";"OU=Administration,DC=esup,DC=local";"2";"0";"0"
+"Domain Controllers";"OU=Domain Controllers,DC=esup,DC=local";"0";"0";"2"
+"Etudiants";"OU=Etudiants,DC=esup,DC=local";"21";"1";"0"
+"Intervenants";"OU=Intervenants,DC=esup,DC=local";"4";"1";"0"
+"IT";"OU=IT,DC=esup,DC=local";"1";"0";"0"
+"Salles-Examens";"OU=Salles-Examens,DC=esup,DC=local";"0";"0";"1"
+"Support-Pedagogique";"OU=Support-Pedagogique,DC=esup,DC=local";"1";"1";"0"

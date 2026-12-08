@@ -1,0 +1,46 @@
+﻿=== Contrôleurs de domaine ===
+
+Name IPv4Address   Site                    IsGlobalCatalog
+---- -----------   ----                    ---------------
+DC01 192.168.10.10 Default-First-Site-Name            True
+DC02 192.168.10.11 Default-First-Site-Name            True
+
+
+
+=== Résumé de la réplication ===
+Heure de début du résumé de la réplication : 2026-12-08 13:00:23
+
+
+
+Début de la collecte des données pour le résumé de la réplication ;
+
+cette opération peut prendre un certain temps :
+
+  .....
+
+
+
+
+
+DSA source             différence max    nb échecs %%   erreur
+
+ DC02                  02h:09m:01s    5 /   5  100  (8524) Échec de l'opération DSA en raison d'une défaillance de la recherche DNS.
+
+
+
+
+
+DSA de destination     différence max    nb échecs %%   erreur
+
+ DC01                  02h:09m:01s    5 /   5  100  (8524) Échec de l'opération DSA en raison d'une défaillance de la recherche DNS.
+
+
+
+
+
+Les erreurs fonctionnelles suivantes se sont produites lors de l'accès aux
+
+informations de réplication :
+
+          58 - DC02.esup.local
+
